@@ -4,6 +4,23 @@
 
 [下载 v1.0.0-fix7 APK](https://github.com/Bruin021126/FlowCam/releases/download/v1.0.0-fix7/FlowCam-v1.0.0-fix7-debug.apk) · [查看所有版本](https://github.com/Bruin021126/FlowCam/releases)
 
+## 应用效果
+
+| 取景与调色 | 拍立得相册 | 照片墙 |
+| :---: | :---: | :---: |
+| ![相机授权前的取景器、快门与二维调色面板](docs/screenshots/portrait-finder.png) | ![不同画幅的相纸网格](docs/screenshots/portrait-grid.png) | ![带胶带装饰的散落式照片墙](docs/screenshots/portrait-wall.png) |
+
+以上为开发阶段的界面渲染图。取景器显示首次授权提示，相册和照片墙使用色块样片展示布局。
+
+<details>
+<summary>展开查看 12 款胶片滤镜对比</summary>
+
+同一张合成测试图经过不同滤镜处理，可以对比天空、草地、肤色和灰阶的变化。
+
+![从原片到拍立得的 12 款滤镜对比](docs/screenshots/filter-comparison-12.png)
+
+</details>
+
 ## 安装与首次拍摄
 
 适用于 Android 12 及以上。当前发布的是 **Debug 测试版**，包名为 `com.flowcam.camera`，约 63 MiB。请在手机上下载 APK，按系统提示安装。
