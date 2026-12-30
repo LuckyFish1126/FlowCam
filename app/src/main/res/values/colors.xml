@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="flowcam_obsidian">#FF0A0B0E</color>
+    <color name="flowcam_shutter_amber">#FFF5A623</color>
+    <color name="flowcam_launcher_bg">#FF0A0B0E</color>
+</resources>

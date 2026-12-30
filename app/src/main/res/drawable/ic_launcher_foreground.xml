@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 外层拍立得腰平取景框轮廓 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F8FA"
+        android:strokeWidth="4"
+        android:pathData="M34,26 L74,26 Q82,26 82,34 L82,74 Q82,82 74,82 L34,82 Q26,82 26,74 L26,34 Q26,26 34,26 Z" />
+    <!-- 顶部流体胶囊指示条 -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M44,35 L64,35 Q67,35 67,38 Q67,41 64,41 L44,41 Q41,41 41,38 Q41,35 44,35 Z" />
+    <!-- 琥珀光学镜片圆环 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F5A623"
+        android:strokeWidth="4"
+        android:pathData="M54,46 A12,12 0 1,0 54,70 A12,12 0 1,0 54,46 Z" />
+    <!-- 镜片中心点 -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M54,54 A4,4 0 1,0 54,62 A4,4 0 1,0 54,54 Z" />
+</vector>
